@@ -1,0 +1,8 @@
+**/node_modules/
+**/uploads/
+.env
+*.mp3
+*.zip
+*.mp4
+*.webm
+*.png
